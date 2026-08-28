@@ -4,18 +4,15 @@
 
 ```
 npm install
-grunt
+npm run build
 ```
 
-## Optional
+Styles live in `assets/css/` using plain CSS and custom properties (`assets/css/variables.css`). Bootstrap is imported from `node_modules` at build time.
 
-If you want to use Browsersync, you can run grunt develop (requires localhost to be setup as voaac.localhost)
+## Development
+
+Run the dev server with file watching and BrowserSync (requires localhost to be setup as voaac.localhost):
 
 ```
-grunt develop
-```
-
-If you haven't previously, install browsersync globally
-```
-sudo npm install -g browser-sync
+npm run dev
 ```
