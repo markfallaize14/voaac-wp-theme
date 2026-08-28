@@ -1,0 +1,9 @@
+node_modules/
+.sass-cache/
+.idea/
+.DS_Store
+cache/*
+dist/css/style.min.*
+dist/css/admin.min.*
+dist/js/script.min.*
+.vscode/
